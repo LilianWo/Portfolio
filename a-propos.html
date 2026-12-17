@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>À propos - Lilian Wojeik</title>
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="a-propos.css">
+  <link rel="icon" type="image/png" href="assets/PortraitVisage.png">
+</head>
+<body>
+
+    <svg width="0" height="0" style="position:absolute;">
+    <filter id="photo-grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" result="noise"/>
+      <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.28 0" in="noise" result="coloredNoise"/>
+      <feComposite operator="in" in="coloredNoise" in2="SourceAlpha" result="clippedNoise"/>
+      <feBlend mode="overlay" in="SourceGraphic" in2="clippedNoise"/>
+    </filter>
+  </svg>
+
+  <header>
+    <div class="container header-flex">
+      <a href="index.html" class="logo">Lilian Wojeik</a>
+      <nav>
+        <a href="projets.html">Projets</a>
+        <a href="a-propos.html" class="active">À propos</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="about-grid">
+
+      <!-- COLONNE GAUCHE : STICKER CENTRÉ EN N&B + 3D -->
+      <div class="head-stage" id="headStage">
+        <div class="head-cutout" id="headCutout">
+          <img src="assets/PortraitVisage.png" alt="Lilian Wojeik">
+        </div>
+      </div>
+
+      <!-- COLONNE DROITE : HIÉRARCHIE DÉGRESSIVE -->
+      <div class="right-col">
+
+        <section class="cv-block">
+          <h2 class="title-xl">Expérience</h2>
+          <div class="cv-list">
+            <p>Elior Group - Chargé de communication digitale (Alternance) <span>2026 - 2027</span></p>
+            <p>Dexxon Data Media - Marketing digital (Stage) <span>2026</span></p>
+            <p>Terre de Sienne - Stratégie & veille RSE (Stage) <span>2025</span></p>
+          </div>
+        </section>
+
+        <section class="cv-block">
+          <h2 class="title-lg">Formation</h2>
+          <div class="cv-list">
+            <p>BUT MMI - Stratégie de communication digitale et design d'expérience <span>2024 - 2027</span></p>
+          </div>
+        </section>
+
+        <section class="cv-block">
+          <h2 class="title-md">Outils</h2>
+          <div class="cv-list">
+            <p>Figma</p>
+            <p>Affinity</p>
+            <p>HTML / CSS</p>
+            <p>Drupal / WordPress</p>
+          </div>
+        </section>
+
+        <section class="cv-block">
+          <h2 class="title-sm">Langues</h2>
+          <div class="cv-list">
+            <p>Français - Natif</p>
+            <p>Anglais - B2 Upper Intermediate (Duolingo 110/160)</p>
+          </div>
+        </section>
+
+      </div>
+    </div>
+  </main>
+
+  <section class="cta">
+    <div class="container cta-flex">
+      <h2>Une opportunité, un projet ou envie d'échanger ?</h2>
+      <a href="contact.html" class="btn">Me contacter →</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-flex">
+      <div class="footer-links">
+        <a href="mailto:wojeiklilian@gmail.com">wojeiklilian@gmail.com</a>
+        <a href="assets/cv-lilian-wojeik.pdf" target="_blank">CV</a>
+        <a href="https://www.linkedin.com/in/lilianwojeik" target="_blank">LinkedIn</a>
+        <a href="mentions-legales.html">Mentions légales</a>
+      </div>
+      <span>© 2026 Lilian Wojeik</span>
+    </div>
+  </footer>
+
+  <script>
+    const stage = document.getElementById('headStage');
+    const head = document.getElementById('headCutout');
+
+    stage.addEventListener('mousemove', (e) => {
+      const rect = stage.getBoundingClientRect();
+      const x = (e.clientX - rect.left) / rect.width - 0.5;
+      const y = (e.clientY - rect.top) / rect.height - 0.5;
+      
+      const rotateY = x * 14;
+      const rotateX = -y * 12;
+      head.style.transition = 'transform 0.18s ease-out';
+      head.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale(1.015)`;
+    });
+
+    stage.addEventListener('mouseleave', () => {
+      head.style.transition = 'transform 0.45s ease-out';
+      head.style.transform = 'rotateX(0deg) rotateY(0deg) scale(1)';
+    });
+  </script>
+
+</body>
+</html>

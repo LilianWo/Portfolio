@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projets - Lilian Wojeik</title>
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="projets.css">
+  <link rel="icon" type="image/png" href="assets/PortraitVisage.png">
+</head>
+<body>
+
+  <header>
+    <div class="container header-flex">
+      <a href="index.html" class="logo">Lilian Wojeik</a>
+      <nav>
+        <a href="projets.html" class="active">Projets</a>
+        <a href="a-propos.html">À propos</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="projects-section">
+
+      <div class="projects-top">
+        <h1>Projets</h1>
+        <div class="filters">
+          <button class="filter-btn active" data-filter="all">Tout</button>
+          <button class="filter-btn" data-filter="web">Web</button>
+          <button class="filter-btn" data-filter="graphisme">Graphisme</button>
+          <button class="filter-btn" data-filter="video">Vidéo</button>
+        </div>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- PROJET 1 : CROCSON -->
+        <a href="projet-crocson.html" class="project-item" data-category="web">
+          <div class="media-box">
+            <img src="assets/MockupCrocson.jpeg" alt="Crocson">
+          </div>
+          <div class="project-meta">
+            <span class="project-title">Crocson</span>
+            <span class="project-cat">Web & SEO</span>
+          </div>
+        </a>
+
+        <!-- PROJET 2 : MAGAZINE 70'S -->
+        <a href="projet-magazine.html" class="project-item" data-category="graphisme">
+          <div class="media-box">
+            <img src="assets/MagazineMockup.png" alt="Magazine 70's">
+          </div>
+          <div class="project-meta">
+            <span class="project-title">Magazine 70's</span>
+            <span class="project-cat">Éditorial</span>
+          </div>
+        </a>
+
+        <!-- PROJET 3 : DEXXON DATA MEDIA -->
+        <a href="projet-dexxon.html" class="project-item" data-category="video">
+          <div class="media-box">
+            <img src="assets/Animation1.mp4" alt="Dexxon Data Media">
+          </div>
+          <div class="project-meta">
+            <span class="project-title">Dexxon Data Media</span>
+            <span class="project-cat">Motion & IA</span>
+          </div>
+        </a>
+
+        <!-- PROJET 4 : NIKE HUMARA -->
+        <a href="projet-nike.html" class="project-item" data-category="graphisme">
+          <div class="media-box">
+            <img src="assets/MockupNike1.png" alt="Nike Humara">
+          </div>
+          <div class="project-meta">
+            <span class="project-title">Nike Humara</span>
+            <span class="project-cat">Affiche</span>
+          </div>
+        </a>
+
+        <!-- PROJET 5 : THE LAST DROP -->
+        <a href="projet-the-last-drop.html" class="project-item" data-category="video">
+          <div class="media-box">
+            <video src="assets/PubTLD.mp4" autoplay muted loop playsinline></video>
+          </div>
+          <div class="project-meta">
+            <span class="project-title">The Last Drop</span>
+            <span class="project-cat">Campagne Vidéo</span>
+          </div>
+        </a>
+
+        <!-- PROJET 6 : HALL OF 23 -->
+        <a href="projet-hallof23.html" class="project-item" data-category="web">
+          <div class="media-box">
+            <img src="assets/HallOf23 accueil.png" alt="Hall Of 23">
+          </div>
+          <div class="project-meta">
+            <span class="project-title">Hall Of 23</span>
+            <span class="project-cat">Web & Code</span>
+          </div>
+        </a>
+
+      </div>
+
+    </section>
+  </main>
+
+  <section class="cta">
+    <div class="container cta-flex">
+      <h2>Une opportunité, un projet ou envie d'échanger ?</h2>
+      <a href="contact.html" class="btn">Me contacter →</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-flex">
+      <div class="footer-links">
+        <a href="mailto:wojeiklilian@gmail.com">wojeiklilian@gmail.com</a>
+        <a href="assets/cv-lilian-wojeik.pdf" target="_blank">CV</a>
+        <a href="https://www.linkedin.com/in/lilianwojeik" target="_blank">LinkedIn</a>
+        <a href="mentions-legales.html">Mentions légales</a>
+      </div>
+      <span>© 2026 Lilian Wojeik</span>
+    </div>
+  </footer>
+
+  <script>
+    const buttons = document.querySelectorAll('.filter-btn');
+    const items = document.querySelectorAll('.project-item');
+
+    buttons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        buttons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        const filter = btn.getAttribute('data-filter');
+
+        items.forEach(item => {
+          if (filter === 'all' || item.getAttribute('data-category') === filter) {
+            item.classList.remove('hidden');
+          } else {
+            item.classList.add('hidden');
+          }
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>

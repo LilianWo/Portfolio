@@ -1,0 +1,342 @@
+*  {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: #F6F3EE;
+      color: #181515;
+      font-family: 'Satoshi', sans-serif;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img,
+    video {
+      display: block;
+      width: 100%;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* HEADER */
+    header {
+      border-bottom: 1px solid #d8d3cb;
+      padding: 24px 0;
+    }
+
+    .header-flex {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .logo {
+      font-weight: 500;
+      font-size: 1.25rem;
+      letter-spacing: -0.02em;
+      text-transform: uppercase;
+    }
+
+    .logo:hover {
+      color: #4A121C;
+    }
+
+    nav {
+      display: flex;
+      gap: 28px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    nav a:hover {
+      color: #4A121C;
+    }
+
+    /* HERO */
+    .hero {
+      padding: 80px 0 60px 0;
+    }
+
+    .hero-text {
+      max-width: 680px;
+      margin-left: auto;
+      margin-bottom: 72px;
+    }
+
+    .hero h1 {
+      font-weight: 500;
+      font-size: clamp(2.2rem, 5vw, 3.8rem);
+      line-height: 1.05;
+      letter-spacing: -0.03em;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 1.05rem;
+      line-height: 1.55;
+      color: #3a3535;
+      max-width: 520px;
+    }
+
+    /* GRILLE 3 PROJETS EN HERO */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .project-card img,
+    .project-card video {
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      border: 1px solid #d8d3cb;
+      margin-bottom: 12px;
+      filter: grayscale(100%);
+      transition: filter 0.3s ease, border-color 0.3s ease;
+    }
+
+    .project-card:hover img,
+    .project-card:hover video {
+      filter: grayscale(0%);
+      border-color: #4A121C;
+    }
+
+    .project-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+    }
+
+    .project-title {
+      font-weight: 700;
+      font-size: 1rem;
+    }
+
+    .project-card:hover .project-title {
+      color: #4A121C;
+    }
+
+    .project-cat {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #5c5555;
+    }
+
+    .more-wrap {
+      margin-top: 40px;
+      text-align: right;
+    }
+
+    .link-more {
+      font-weight: 700;
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      border-bottom: 1.5px solid #181515;
+      padding-bottom: 3px;
+    }
+
+    .link-more:hover {
+      color: #4A121C;
+      border-color: #4A121C;
+    }
+
+    /* MINI BLOC À PROPOS */
+    .about-teaser {
+      border-top: 1px solid #d8d3cb;
+      padding: 64px 0;
+    }
+
+    .about-flex {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 24px;
+    }
+
+    .about-teaser .label {
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #5c5555;
+    }
+
+    .about-content {
+      max-width: 680px;
+      width: 100%;
+    }
+
+    .about-content p {
+      font-size: 1.25rem;
+      line-height: 1.45;
+      margin-bottom: 20px;
+    }
+
+    .about-sub {
+      font-size: 1rem !important;
+      color: #4a4444;
+      margin-bottom: 24px !important;
+    }
+
+    .about-tags {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #4A121C;
+      margin-bottom: 28px;
+    }
+
+    .about-photo {
+      width: 240px;
+      height: 320px;
+      object-fit: cover;
+      object-position: center 75%;
+      border: 1px solid #181515;
+      filter: grayscale(100%);
+      flex-shrink: 0;
+    }
+
+    @media (max-width: 900px) {
+      .about-photo {
+        width: 100%;
+        max-width: 320px;
+        height: 320px;
+      }
+    }
+
+    /* CTA AVANT FOOTER */
+    .cta {
+      background: #4A121C;
+      color: #F6F3EE;
+      padding: 64px 0;
+      margin-top: auto;
+    }
+
+    .cta-flex {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .cta h2 {
+      font-weight: 700;
+      font-size: 2rem;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      max-width: 580px;
+    }
+
+    .btn {
+      background: #F6F3EE;
+      color: #4A121C;
+      padding: 15px 26px;
+      font-weight: 700;
+      text-transform: uppercase;
+      font-size: 0.88rem;
+      letter-spacing: 0.03em;
+      white-space: nowrap;
+    }
+
+    .btn:hover {
+      opacity: 0.9;
+    }
+
+    /* FOOTER */
+    footer {
+      border-top: 1px solid #d8d3cb;
+      padding: 28px 0;
+      font-size: 0.85rem;
+    }
+
+    .footer-flex {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a:hover {
+      color: #4A121C;
+    }
+
+    /* RESPONSIVE TABLETTE & TELEPHONE */
+    @media (max-width: 900px) {
+      .hero-text,
+      .about-content {
+        margin-left: 0;
+        max-width: 100%;
+      }
+      .about-flex {
+        flex-direction: column;
+        gap: 16px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .hero {
+        padding: 48px 0;
+      }
+      .hero-text {
+        margin-bottom: 40px;
+      }
+      .projects-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+      .project-card img,
+      .project-card video {
+        filter: grayscale(0%);
+      }
+      .more-wrap {
+        text-align: left;
+      }
+      .about-teaser {
+        padding: 48px 0;
+      }
+      .about-content p {
+        font-size: 1.1rem;
+      }
+      .header-flex,
+      .cta-flex,
+      .footer-flex {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .cta h2 {
+        font-size: 1.6rem;
+      }
+      .btn {
+        width: 100%;
+        text-align: center;
+      }
+    }

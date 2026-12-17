@@ -56,13 +56,35 @@
     }
 
     nav {
-      display: flex;
-      gap: 28px;
-      font-size: 0.9rem;
-      font-weight: 500;
-      text-transform: uppercase;
-      letter-spacing: 0.03em;
-    }
+  display: flex;
+  gap: 28px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  align-items: center;
+}
+
+.lang-btn {
+  background: transparent;
+  border: 1px solid #d8d3cb;
+  color: #181515;
+  font-family: inherit;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 5px 10px;
+  cursor: pointer;
+  line-height: 1;
+  transition: all 0.2s ease;
+}
+
+.lang-btn:hover {
+  background: #4A121C;
+  border-color: #4A121C;
+  color: #F6F3EE;
+}
 
     nav a:hover {
       color: #4A121C;

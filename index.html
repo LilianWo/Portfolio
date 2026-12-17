@@ -14,17 +14,18 @@
     <div class="container header-flex">
       <a href="index.html" class="logo">Lilian Wojeik</a>
       <nav>
-        <a href="projets.html">Projets</a>
-        <a href="a-propos.html">À propos</a>
-        <a href="contact.html">Contact</a>
+        <a href="projets.html" data-i18n="nav_projects">Projets</a>
+        <a href="a-propos.html" data-i18n="nav_about">À propos</a>
+        <a href="contact.html" data-i18n="nav_contact">Contact</a>
+        <button id="lang-toggle" class="lang-btn" aria-label="Changer de langue">EN</button>
       </nav>
     </div>
   </header>
 
   <main class="container hero">
     <div class="hero-text">
-      <h1>Stratégie digitale, création & web</h1>
-      <p>Chargé de communication digitale & création. Je conçois des identités visuelles, des contenus et des interfaces web.</p>
+      <h1 data-i18n="hero_title">Stratégie digitale, création & web</h1>
+      <p data-i18n="hero_desc">Chargé de communication digitale & création. Je conçois des identités visuelles, des contenus et des interfaces web.</p>
     </div>
 
     <div class="projects-grid">
@@ -42,7 +43,7 @@
         <img src="assets/MagazineMockup.png" alt="Magazine 70's">
         <div class="project-meta">
           <span class="project-title">Magazine 70's</span>
-          <span class="project-cat">Éditorial</span>
+          <span class="project-cat" data-i18n="cat_editorial">Éditorial</span>
         </div>
       </a>
 
@@ -51,40 +52,40 @@
         <video src="assets/Animation1.mp4" poster="assets/MockupDexxon.png" autoplay loop muted playsinline></video>
         <div class="project-meta">
           <span class="project-title">Dexxon Data Media</span>
-          <span class="project-cat">Motion & IA</span>
+          <span class="project-cat" data-i18n="cat_motion">Motion & IA</span>
         </div>
       </a>
     </div>
 
     <div class="more-wrap">
-      <a href="projets.html" class="link-more">Voir tous les projets →</a>
+      <a href="projets.html" class="link-more" data-i18n="more_projects">Voir tous les projets →</a>
     </div>
   </main>
 
   <!-- MINI BLOC À PROPOS -->
   <section class="about-teaser">
     <div class="container about-flex">
-      <span class="label">À propos</span>
+      <span class="label" data-i18n="about_label">À propos</span>
       <img src="assets/portrait.PNG" alt="Lilian Wojeik" class="about-photo">
       <div class="about-content">
-        <p>En 3e année de BUT MMI (parcours stratégie de communication digitale et design d'expérience) et en alternance chez Elior Group, j'accompagne des projets entre stratégie digitale, création de contenu et conception web.</p>
-        <p class="about-sub">Mon approche : privilégier la clarté visuelle et l'efficacité concrète pour transformer une idée en support lisible, qu'il s'agisse d'une identité, d'une vidéo ou d'un site.</p>
+        <p data-i18n="about_p1">En 3e année de BUT MMI (parcours stratégie de communication digitale et design d'expérience) et en alternance chez Elior Group, j'accompagne des projets entre stratégie digitale, création de contenu et conception web.</p>
+        <p class="about-sub" data-i18n="about_p2">Mon approche : privilégier la clarté visuelle et l'efficacité concrète pour transformer une idée en support lisible, qu'il s'agisse d'une identité, d'une vidéo ou d'un site.</p>
         <div class="about-tags">
-          <span>Stratégie & Contenu</span>
+          <span data-i18n="tag_1">Stratégie & Contenu</span>
           <span>•</span>
-          <span>Direction Créative</span>
+          <span data-i18n="tag_2">Direction Créative</span>
           <span>•</span>
-          <span>Intégration Web</span>
+          <span data-i18n="tag_3">Intégration Web</span>
         </div>
-        <a href="a-propos.html" class="link-more">En savoir plus →</a>
+        <a href="a-propos.html" class="link-more" data-i18n="about_more">En savoir plus →</a>
       </div>
     </div>
   </section>
 
   <section class="cta">
     <div class="container cta-flex">
-      <h2>Une opportunité, un projet ou envie d'échanger ?</h2>
-      <a href="contact.html" class="btn">Me contacter →</a>
+      <h2 data-i18n="cta_title">Une opportunité, un projet ou envie d'échanger ?</h2>
+      <a href="contact.html" class="btn" data-i18n="cta_btn">Me contacter →</a>
     </div>
   </section>
 
@@ -92,13 +93,15 @@
     <div class="container footer-flex">
       <div class="footer-links">
         <a href="mailto:wojeiklilian@gmail.com">wojeiklilian@gmail.com</a>
-        <a href="assets/CV-USA.pdf" target="_blank">CV</a>
+        <a href="assets/CV-USA.pdf" class="cv-link" target="_blank">CV</a>
         <a href="https://www.linkedin.com/in/lilianwojeik" target="_blank">LinkedIn</a>
-        <a href="mentions-legales.html">Mentions légales</a>
+        <a href="mentions-legales.html" data-i18n="footer_legal">Mentions légales</a>
       </div>
       <span>© 2026 Lilian Wojeik</span>
     </div>
   </footer>
+
+  <script src="lang.js"></script>
 
 </body>
 </html>

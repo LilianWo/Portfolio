@@ -68,39 +68,38 @@
       color: #4A121C;
     }
 
-    /* HERO */
-    .hero {
-      padding: 80px 0 60px 0;
-    }
+   /* HERO */
+.hero {
+  padding: clamp(40px, 6vw, 72px) 0 clamp(48px, 6vw, 64px);
+}
 
-    .hero-text {
-      max-width: 680px;
-      margin-left: auto;
-      margin-bottom: 72px;
-    }
+.hero-text {
+  max-width: 720px;
+  margin-bottom: clamp(36px, 5vw, 56px);
+}
 
-    .hero h1 {
-      font-weight: 500;
-      font-size: clamp(2.2rem, 5vw, 3.8rem);
-      line-height: 1.05;
-      letter-spacing: -0.03em;
-      text-transform: uppercase;
-      margin-bottom: 20px;
-    }
+.hero h1 {
+  font-weight: 500;
+  font-size: clamp(2.1rem, 5.5vw, 4rem);
+  line-height: 1.04;
+  letter-spacing: -0.03em;
+  text-transform: uppercase;
+  margin-bottom: 18px;
+}
 
-    .hero p {
-      font-size: 1.05rem;
-      line-height: 1.55;
-      color: #3a3535;
-      max-width: 520px;
-    }
+.hero p {
+  font-size: clamp(1rem, 1.4vw, 1.1rem);
+  line-height: 1.55;
+  color: #3a3535;
+  max-width: 540px;
+}
 
-    /* GRILLE 3 PROJETS EN HERO */
-    .projects-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 24px;
-    }
+/* GRILLE 3 PROJETS EN HERO */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
 
     .project-card img,
     .project-card video {
@@ -289,54 +288,35 @@
       color: #4A121C;
     }
 
-    /* RESPONSIVE TABLETTE & TELEPHONE */
     @media (max-width: 900px) {
-      .hero-text,
-      .about-content {
-        margin-left: 0;
-        max-width: 100%;
-      }
-      .about-flex {
-        flex-direction: column;
-        gap: 16px;
-      }
-    }
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
 
-    @media (max-width: 768px) {
-      .hero {
-        padding: 48px 0;
-      }
-      .hero-text {
-        margin-bottom: 40px;
-      }
-      .projects-grid {
-        grid-template-columns: 1fr;
-        gap: 32px;
-      }
-      .project-card img,
-      .project-card video {
-        filter: grayscale(0%);
-      }
-      .more-wrap {
-        text-align: left;
-      }
-      .about-teaser {
-        padding: 48px 0;
-      }
-      .about-content p {
-        font-size: 1.1rem;
-      }
-      .header-flex,
-      .cta-flex,
-      .footer-flex {
-        flex-direction: column;
-        align-items: flex-start;
-      }
-      .cta h2 {
-        font-size: 1.6rem;
-      }
-      .btn {
-        width: 100%;
-        text-align: center;
-      }
-    }
+  .about-flex {
+    flex-direction: column;
+    gap: 16px;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero {
+    padding: 32px 0 48px;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .project-card img,
+  .project-card video {
+    filter: grayscale(0%);
+  }
+
+  .more-wrap {
+    text-align: left;
+    margin-top: 28px;
+  }
+}
